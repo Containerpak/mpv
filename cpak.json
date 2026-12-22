@@ -4,7 +4,7 @@
   "name": "mpv",
   "description": "Play video and audio files with a scriptable media player.",
   "version": "0.41.0",
-  "image": "ghcr.io/containerpak/mpv@sha256:0ce78eeae31c2e3e6f269f96302c27693e30866bb73046f8c30de2016dbe53b2",
+  "image": "ghcr.io/containerpak/mpv@sha256:ce5add6bbc9e03ef60994cdfc2d458bc87ffd0cb2a9aada1d45f9c67c935b552",
   "binaries": [
     "/usr/bin/mpv"
   ],
